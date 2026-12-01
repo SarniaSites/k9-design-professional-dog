@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="K9 Design paw mark">
+  <!-- Redrawn from the K9 Design logo: a lime disc with a clawed paw cut out of it -->
+  <defs>
+    <radialGradient id="disc" cx="50%" cy="42%" r="60%">
+      <stop offset="0" stop-color="#eef07a"/>
+      <stop offset="1" stop-color="#b9d84a"/>
+    </radialGradient>
+    <path id="toe" d="M0-24C7-11 13-2 13 8a13 13 0 0 1-26 0C-13-2-7-11 0-24Z"/>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="url(#disc)"/>
+  <g fill="#2e3a17">
+    <use href="#toe" transform="translate(52 92) rotate(-38) scale(.86)"/>
+    <use href="#toe" transform="translate(78 64) rotate(-12)"/>
+    <use href="#toe" transform="translate(118 62) rotate(12)"/>
+    <use href="#toe" transform="translate(146 88) rotate(38) scale(.86)"/>
+    <path d="M66 140c-6-20 12-42 34-42s40 22 34 42c-4 13-18 12-34 10-16 2-30 3-34-10Z"/>
+  </g>
+</svg>

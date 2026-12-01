@@ -1,0 +1,13 @@
+{
+  "name": "k9-design-groomer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "K9 Design – dog and cat groomer, Guernsey. Draft website.",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --minify",
+    "watch": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
